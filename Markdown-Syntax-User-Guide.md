@@ -81,12 +81,6 @@ Just like a regular web link, but start with *mailto*:
 2. Copy the last part of the video URL. The URL will look like this: https://www.youtube.com/watch?v=bTVIMt3XllM. You only need the last part:bTVIMt3XllM 
 3. Paste the last past of the URL into the code below where instructed:
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-LAST PART HERE">
-         <img src="https://img.youtube.com/vi/Z-LAST PART HERE/0.jpg" style="width:100%;">
-      </a>
-</div>
-
 **Example**: 
 
 <div align="left">
