@@ -78,12 +78,12 @@ Just like a regular web link, but start with *mailto*:
 ## How to Create a Link to a YouTube Video
 
 1. Go to the YouTube page with the video that you want to link.
-2. Copy the last part of the video URL. The URL will look like this: https://www.youtube.com/watch?v=bTVIMt3XllM. You only need the last part:bTVIMt3XllM 
+2. Copy the video URL. The URL will look like this: https://www.youtube.com/watch?v=bTVIMt3XllM. You only need the last part OF THE URL: bTVIMt3XllM. 
 3. Paste the last past of the URL into the code below where instructed:
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=LAST PART HERE">
-         <img src="https://img.youtube.com/vi/LAST PART HERE/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=PASTE URL HERE">
+         <img src="https://img.youtube.com/vi/PASTE URL HERE/0.jpg" style="width:100%;">
       </a>
 </div>
 
