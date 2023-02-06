@@ -57,6 +57,8 @@ Here are two different templates for how to create a table using Markdown:
 3. Navigate to the location of the file and upload it to your repository.
 4. Copy the link to the file.
 
+![D20 Dice Image](https://github.com/JenArmenta/writing-samples/blob/main/D20%20Image)
+
 D20 Image
 
 ## How to Create a Mail Link
