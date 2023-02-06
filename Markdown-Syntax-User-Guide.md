@@ -82,16 +82,16 @@ Just like a regular web link, but start with *mailto*:
 3. Paste the last past of the URL into the code below where instructed:
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-LAST PART HERE">
-         <img src="https://img.youtube.com/vi/Z-LAST PART HERE/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=LAST PART HERE">
+         <img src="https://img.youtube.com/vi/LAST PART HERE/0.jpg" style="width:100%;">
       </a>
 </div>
 
 **Example**: 
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-HUBNt18RFbo">
-         <img src="https://img.youtube.com/vi/Z-HUBNt18RFbo/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=HUBNt18RFbo">
+         <img src="https://img.youtube.com/vi/HUBNt18RFbo/0.jpg" style="width:100%;">
       </a>
 </div>
 
