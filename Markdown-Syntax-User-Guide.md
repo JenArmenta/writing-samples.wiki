@@ -75,7 +75,25 @@ Just like a regular web link, but start with *mailto*:
 [jenarmenta@gmail.com](mailto:jenarmenta@gmail.com)
 
 
+## How to Create a Link to a YouTube Video
 
+1. Go to the YouTube page with the video that you want to link.
+2. Copy the video URL at the top of the page. It will look like this: https://www.youtube.com/watch?v=bTVIMt3XllM.
+3. Paste the URL into the code below.
+
+<div align="left">
+      <a href="link goes here">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+**Example**: 
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=bTVIMt3XllM">
+         <img src="https://img.youtube.com/vi/v=bTVIMt3XllM/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 
 
