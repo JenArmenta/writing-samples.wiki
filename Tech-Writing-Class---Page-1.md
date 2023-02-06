@@ -1,14 +1,10 @@
 # Wiki and Markdown Practice
 
-This is the initial text.
+Practice creating headings and tables.
 
 ## This is how to create a table.
 
 
-
-
-
-### Heading 3
-
-
-Welcome to the writing-samples wiki!
+| col1 | col2| col3 |
+--- | --- | ---
+| col1 text | col2 text | col3 text |
