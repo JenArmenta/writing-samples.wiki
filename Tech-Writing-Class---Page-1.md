@@ -18,4 +18,9 @@ Practice creating headings, tables, uploading images and files.
 
 ## Uploading Images and Files
 
+1. Go to the code page of your project.
+2. Choose Add File.
+3. Navigate to the location of the file and upload it to your repository.
+4. Copy the link to the file.
+
 
