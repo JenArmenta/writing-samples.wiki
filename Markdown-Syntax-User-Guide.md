@@ -1,6 +1,7 @@
 # Markdown Syntax User Guide
 
-This Markdown Guide provides an overview of Markdown syntax elements. Below there are examples for creating headings, tables, and how to upload images and files.
+This Markdown Guide provides an overview of Markdown syntax elements. Below there are examples for creating a Table of Contents, headings, tables, and how to upload images and files.
+
 
 
 ## How to Create Headings
@@ -13,6 +14,22 @@ This Markdown Guide provides an overview of Markdown syntax elements. Below ther
 ###### Heading 6
 
 
+
+## How to Create a Table of Contents (ToC)
+
+Here are two different templates for how to create a Table of Context using Markdown:
+1. 
+# My Topic Title
+## My topic subtitle
+Here comes my text. The next one is a set of steps:
+1. Step 1.
+2. Step 2....
+
+2. **Syntax**: To create links to the headings of a ToC, separate spaces in the title with a dash (-).
+
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My topic subtitle](#my-topic-subtitle)
 
 ## How to Create a Table
 
@@ -39,7 +56,7 @@ Here are two different templates for how to create a table using Markdown:
 3. Navigate to the location of the file and upload it to your repository.
 4. Copy the link to the file.
 
-
+D20 Image
 
 ## How to Create a Mail or Website Link
 
