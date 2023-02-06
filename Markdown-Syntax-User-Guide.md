@@ -1,8 +1,22 @@
-# Wiki and Markdown Practice
+# Markdown Syntax User Guide
 
-Practice creating headings, tables, uploading images and files.
+This Markdown Guide provides an overview of Markdown syntax elements. Below there are examples for creating headings, tables, and how to upload images and files.
 
-## This is how to create a table.
+
+## How to Create Headings
+
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+##### Heading 5
+###### Heading 6
+
+
+
+## How to Create a Table
+
+Here are two different templates for how to create a table using Markdown:
 
 | col1 | col2| col3 |
 --- | --- | ---
@@ -16,7 +30,9 @@ Practice creating headings, tables, uploading images and files.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-## Uploading Images and Files
+
+
+## How to Upload Images and Files
 
 1. Go to the code page of your project.
 2. Choose Add File.
